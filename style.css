@@ -56,7 +56,7 @@
 
 main {
   min-height: 100vh;
-  background: url("photo-1557411197-336ed936e9fa.avif") no-repeat;
+  background: url("images/photo-1557411197-336ed936e9fa.avif") no-repeat;
   background-size: cover;
   background-position: center;
   pointer-events: auto;
